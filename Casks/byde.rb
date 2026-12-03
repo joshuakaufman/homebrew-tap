@@ -1,6 +1,6 @@
 cask "byde" do
-  version "1.1"
-  sha256 "fcef8287fa7cbadce9d53781595962dc8fd781b28b05246fa66a6991de419fc4"
+  version "1.1.1"
+  sha256 "732148b1ff381d31190cecc1a534cb3e530f5155ae21c5a45065f6263b1adcb8"
 
   url "https://github.com/joshuakaufman/byde/releases/download/v#{version}/Byde-#{version}.dmg"
   name "Byde"
